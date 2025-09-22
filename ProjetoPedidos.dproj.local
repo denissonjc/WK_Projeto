@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/04/14 10:10:25.000.726,=C:\Users\denisson.camargos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:49:03.000.774,=C:\Users\denisson.camargos\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:52:36.000.277,C:\Users\denisson.camargos\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\View\uFrmPedido.pas</Transaction>
+    <Transaction>2025/09/18 20:52:36.000.277,C:\Users\denisson.camargos\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Projetos\WK\ProjetoPedidos\View\uFrmPedido.dfm</Transaction>
+    <Transaction>2025/09/18 20:53:41.000.425,C:\Users\denisson.camargos\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Projetos\WK\ProjetoPedidos\ProjetoPedidos.dproj</Transaction>
+    <Transaction>2025/09/18 20:54:31.000.243,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:54:44.000.334,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\Config\uDbConfig.pas</Transaction>
+    <Transaction>2025/09/18 20:55:24.000.531,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:55:35.000.408,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\Config\uDatabase.pas</Transaction>
+    <Transaction>2025/09/18 20:56:10.000.955,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:56:21.000.620,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\Model\uModels.pas</Transaction>
+    <Transaction>2025/09/18 20:56:55.000.419,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:57:08.000.094,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\Model\uDAOs.pas</Transaction>
+    <Transaction>2025/09/18 20:58:02.000.927,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 20:58:18.000.540,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\Controller\uPedidoController.pas</Transaction>
+    <Transaction>2025/09/18 21:33:17.000.735,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 21:33:57.000.997,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\View\uFrmBuscaCliente.pas</Transaction>
+    <Transaction>2025/09/18 21:33:57.000.997,C:\Projetos\WK\ProjetoPedidos\Unit1.dfm=C:\Projetos\WK\ProjetoPedidos\View\uFrmBuscaCliente.dfm</Transaction>
+    <Transaction>2025/09/18 21:41:24.000.915,=C:\Projetos\WK\ProjetoPedidos\Unit1.pas</Transaction>
+    <Transaction>2025/09/18 21:41:41.000.061,C:\Projetos\WK\ProjetoPedidos\Unit1.dfm=C:\Projetos\WK\ProjetoPedidos\View\uFrmBuscaProduto.dfm</Transaction>
+    <Transaction>2025/09/18 21:41:41.000.061,C:\Projetos\WK\ProjetoPedidos\Unit1.pas=C:\Projetos\WK\ProjetoPedidos\View\uFrmBuscaProduto.pas</Transaction>
+  </Transactions>
+</BorlandProject>
